@@ -15,7 +15,7 @@ Practice Paper Builder is a **single-file AI skill** ([`SKILL.md`](SKILL.md)) th
 ## Promotional Video
 
 <!-- Insert / drag-and-drop your promotional video here -->
-_Insert promotional video here_
+https://github.com/nobrocoding/practice-paper-builder/blob/main/assets/media/practice-paper-builder-promo-16x9.mp4
 
 ---
 
